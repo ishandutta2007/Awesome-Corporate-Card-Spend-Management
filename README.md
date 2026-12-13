@@ -22,20 +22,13 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Ramp](https://ramp.com/)**  
-  **The most aggressive free tier in corporate spend management.** **Free: $0/user/month** with unlimited cards, expense policy enforcement, auto-receipt collection, QuickBooks/Xero integrations, and a 2% cash-back checking account . **Plus: $15/user/month** (or 20% off annual) adds AI-driven expense reviews, auto-lock cards on compliance failures, NetSuite/Sage Intacct integrations, multi-entity support, and batch payments . **Enterprise: custom** for global multi-entity organizations with local currency cards in 30+ countries . **30-day free trial** for Plus . Best for teams wanting a full-featured spend platform at zero base cost, with AI automation available as they scale.
-
-- **[Brex](https://www.brex.com/)**  
-  **AI-powered spend platform with a free Essentials tier.** **Essentials: $0/user/month** with global card acceptance, 1 local card program, up to two entities, AI-powered custom rules, travel booking, bill pay, and API access . **Premium: $12/user/month** adds multiple expense policies, dynamic approval chains, AI compliance audit detection, multi-entity (US & International), live budgets, and ERP/HRIS integrations . **Enterprise: custom** for unlimited entities and local currency cards in 50+ countries . **30-day free trial** for Premium (one per lifetime) . Best for companies wanting a free entry point with robust AI controls available on a low-cost paid tier.
-
-- **[Stripe Corporate Card](https://stripe.com/issuing)**  
-  **Free corporate card exclusively for Stripe customers.** **No annual fees, no setup fees, no foreign transaction fees, no late fees** . **Unlimited 1.5% cash back** on all purchases, redeemable as statement credits . **Zero cost for employee and virtual cards** via Stripe Issuing . Customizable spending limits per employee, merchant category controls, real-time transaction visibility . Integrates with Expensify and Xero for automatic expense sync . **Charge card only**—must pay balance in full each month; Stripe auto-debits your bank account . Best for existing Stripe customers wanting a free corporate card with simple rewards and tight integration into their payment stack.
-
-- **[Navan](https://navan.com/)**  
-  **All-in-one travel and expense platform.** Combines corporate cards with travel booking, expense automation, and spend management. Positioned for companies wanting to consolidate travel and expense under a single platform with AI-powered policy enforcement.
-
-- **[Spendesk](https://www.spendesk.com/)**  
-  **European spend management platform with corporate cards.** Combines smart corporate cards, expense management, invoice processing, and approval workflows. **No active user fees**—pricing based on platform fee + transaction fees; help-center example shows **€299/month with 100 transactions** (not a standard rate) . Positioned for European companies wanting an integrated spend stack.
+| Platform | Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Stripe Corporate Card](https://stripe.com/issuing)** | **$0/mo** (no annual, setup, FX, or late fees; 1.5% cash back) | **Free forever** for Stripe customers; default ~$5,000/day or per-auth limit initially (scales with Stripe processing history); charge card (paid in full monthly) | **$159B valuation** (Feb 2026 tender offer; ~$6.8B 2025 revenue) | Corporate charge card via Stripe Issuing with unlimited virtual/employee cards, MCC controls, and Expensify/Xero sync. |
+| **[Ramp](https://ramp.com/)** | **Free: $0/user/mo**; Plus: **$15/user/mo** (+ platform fee); Enterprise: custom | **Free forever**: unlimited cards, auto-receipts, QuickBooks/Xero sync, 2% cash-back checking; **30-day free trial** for Plus | **$60B valuation** (Oct 2026 round; >$2B ARR) | Full-featured spend management platform with AI-driven expense reviews, auto-lock compliance, and multi-entity support. |
+| **[Navan](https://navan.com/)** | **Free** (first 5 users); **$15/active user/mo** (6+ users); Travel booking: **$0** (<300 employees) | **Free forever** for up to **5 active monthly expensing users** + free travel booking (<300 employees); no time-bound trial | **~$6.2B–$6.7B market cap** (Nasdaq: NAVN; ~$702M FY revenue) | All-in-one travel and expense platform combining corporate cards, travel booking, and AI-powered policy enforcement. |
+| **[Brex](https://www.brex.com/)** | **Essentials: $0/user/mo**; Premium: **$12/user/mo**; Enterprise: custom | **Free forever** (Essentials): global cards, 1 local card program, up to 2 entities, AI rules, bill pay; **30-day free trial** for Premium | **$5.15B** (acquired by Capital One, Apr 2026; ~$700M ARR) | AI-powered spend platform with dynamic approval chains, multi-entity support, live budgets, and ERP/HRIS integrations. |
+| **[Spendesk](https://www.spendesk.com/)** | **Custom quote** (no active user fees; help-center example: **€299/mo** for 100 transactions) | **No free plan or free trial** (requires formal onboarding and custom demo) | **~$1.1B–$1.5B valuation** (~$52M–$113M ARR, profitable) | European spend management platform combining smart corporate cards, expense management, invoice processing, and approvals. |
 
 ## Open-Source GitHub Projects
 
