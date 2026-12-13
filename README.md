@@ -1,26 +1,46 @@
-# Awesome-Corporate-Card-Spend-Management
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Corporate Card & Spend Management Banner" width="100%"/>
+</p>
 
-## Top Corporate Card & Spend Management Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Card-Spend-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Card-Spend-Management?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Card-Spend-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Corporate Cards, Expense Automation & Self-Hosted Spend Control Gateways*  
-**Last updated: March 2026**
+# 💳 Awesome Corporate Card & Spend Management
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Corporate Card & Spend Management**. These tools help organizations issue cards, control employee spending, automate expense reporting, and reconcile transactions—covering everything from all-in-one commercial platforms with free tiers to open-source gateways that enforce spending caps and human approvals for AI agents.
+> **Curated directory of corporate card platforms, business spend management (BSM) SaaS, and open-source expense & spend-control systems.**  
+> *Last updated: December 2026*
 
-**Examples** include Ramp, Brex, Stripe Corporate Card, Navan, Spendesk, and Quarter (the category leaders).
+This repository tracks notable **SaaS platforms** and **open-source GitHub projects** for **corporate cards, expense automation, accounts payable, and self-hosted spend control**. Whether you are evaluating commercial platforms with free tiers (like **Stripe Corporate Card**, **Ramp**, **Navan**, **Brex**, and **Spendesk**) or deploying open-source ERP, budgeting, and AI-agent spend guardrails (**Odoo**, **ERPNext**, **Actual Budget**, **Firefly III**, **Wallos**, **Quarter**), this guide provides transparent pricing, free-tier limits, and ecosystem benchmarks.
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted spend control, open-source expense claim systems, and community-driven financial guardrails—ideal for teams seeking data sovereignty, avoiding per-user SaaS fees, and maintaining full control over approval logic and financial data. The open-source landscape is genuinely functional but bifurcated: **expense-claims-for-claude-code** provides a complete expense claims database and agent commands with no per-seat fees , **Quarter** enforces spending caps and human approvals for AI agents with a tamper-evident ledger , and **SpendSync** pipes corporate card transactions into double-entry ledger entries with ERP sync .
+---
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+## 📑 Table of Contents
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-## SaaS/Hosted Platforms
+---
+
+## 📊 Sector Overview & Market Dynamics
+
+- **Estimated Market Size:** The global **Business Spend Management (BSM) software** market is estimated at **~$25.38 billion in 2026** (with **Expense Management Software** at **~$8.48 billion**), while the broader **global commercial/corporate card market** is valued between **$186 billion and $259 billion** (processing trillions in annual payment volume).
+- **Market Structure:** The sector exhibits a **hybrid structure**—**concentrated** at the traditional enterprise level (where legacy incumbents like SAP Concur and major card networks dominate), but **moderately to highly fragmented** in the modern SME and mid-market spend-management segment, where fintech challengers (**Ramp, Brex, Navan, Spendesk**, and others) compete aggressively with low switching costs and rapid AI feature parity.
+
+---
+
+## ☁️ SaaS / Hosted Platforms
+
+*Sorted descending by company size (valuation / market cap).*
 
 | Platform | Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) | Description |
 | :--- | :--- | :--- | :--- | :--- |
@@ -30,44 +50,66 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[Brex](https://www.brex.com/)** | **Essentials: $0/user/mo**; Premium: **$12/user/mo**; Enterprise: custom | **Free forever** (Essentials): global cards, 1 local card program, up to 2 entities, AI rules, bill pay; **30-day free trial** for Premium | **$5.15B** (acquired by Capital One, Apr 2026; ~$700M ARR) | AI-powered spend platform with dynamic approval chains, multi-entity support, live budgets, and ERP/HRIS integrations. |
 | **[Spendesk](https://www.spendesk.com/)** | **Custom quote** (no active user fees; help-center example: **€299/mo** for 100 transactions) | **No free plan or free trial** (requires formal onboarding and custom demo) | **~$1.1B–$1.5B valuation** (~$52M–$113M ARR, profitable) | European spend management platform combining smart corporate cards, expense management, invoice processing, and approvals. |
 
-## Open-Source GitHub Projects
+---
 
-- **[expense-claims-for-claude-code](https://github.com/Enterprise-DNA-OS/expense-claims-for-claude-code)**  
-  **The most complete open-source expense claims system with zero per-seat fees.** **Free and open source**, works with Claude Code, Codex, OpenCode, or Cursor . **No web front end**—you open the folder in your agent and ask questions in plain language; it runs the right query against your own records . **Covers the full expense lifecycle**: claims and their lines, receipts and declarations, company card matching, duplicate checks, and the reimbursement batch file for your accounting system . **Record checks** include the Australian tax invoice rule and New Zealand taxable supply information rules for GST credits . **Commands**: `/claim`, `/people`, `/categories`, `/spend`, `/gst`, `/duplicates`, `/customise` . **No seats, no tiers, no add-ons, no lock-in**—export your data anytime . **Runs on embedded Postgres (PGlite) or your own Postgres/Supabase** . **Best for teams wanting a complete expense claims backend** they control, with agent-driven interaction replacing a traditional UI.
+## 🛠️ Open-Source GitHub Projects
 
-- **[Quarter](https://github.com/quarterso/quarter)**  
-  **The most security-focused open-source spend control gateway for AI agents.** **Pre-release**, self-hosted . **Works in five steps**: holds the worst-case cost of a call, checks it against caps, forwards the call with the agent's own vendor key (never stored), records real cost per agent/task/customer, and gives finance a dashboard, approvals, and a month-end journal . **Spending caps** with configurable limits (default $100/month total); **human approvals** for calls that exceed caps or match payee rules . **Tamper-evident ledger** for auditability . **Shadow mode** lets you test rules without blocking—`would_hold` rows log what would have been stopped . **Runs on your machine** with a mock vendor demo that costs nothing; Docker image available . **Critical caveat**: without agent keys, the gateway refuses to listen beyond localhost . **Best for teams deploying AI agents** that need spending guardrails and audit trails before letting agents transact autonomously.
+*Sorted descending by GitHub star count. Self-hosted expense management, ERP spend control, and AI-agent spending guardrails.*
 
-- **[SpendSync](https://github.com/topics/dlq?l=typescript&o=desc&s=stars)**  
-  **The most production-oriented open-source pipeline for corporate card → ledger → ERP sync.** **TypeScript**, receives **real-time corporate card transaction webhooks**, creates **auditable double-entry journal entries** in a local PostgreSQL ledger, and **asynchronously syncs to Odoo 17 ERP** via BullMQ job queues . **Built-in retry logic and dead letter queue (DLQ) alerting** for failed syncs . **Best as a reference architecture** for teams building custom spend reconciliation pipelines—it handles the hard part of reliable, idempotent financial data movement .
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  Comprehensive open-source ERP suite (Python/JS) with dedicated **Expenses** (receipt OCR, employee reimbursements) and **Purchase** modules for vendor bills, multi-tier purchase approvals, spend limits, and 3-way matching.
 
-- **[AwoExpense](https://wordpress.org/plugins/awoexpense/)**  
-  **Self-contained corporate expense and invoice management for WordPress.** **100% local**—runs entirely inside your WordPress site with **zero automatic external HTTP requests** by default . **Employee expense receipts, supplier purchase invoices, multi-rate VAT calculations, 4-stage manager approvals, bilingual A4 reporting in 10 languages, numbered receipt photo appendix printing, CSV export, and JSON backup/restore** . **All features unlocked locally with zero artificial limits** . **Privacy**: all records and company settings stored in your own `wp_options` table; no data transmitted externally without explicit admin action . **Best for organizations already on WordPress** wanting a no-cost, no-cloud expense management workspace.
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Full-featured open-source ERP built on the Frappe framework. Includes **Expense Claims**, **Buying/Procurement**, cost-center budget tracking, spending limits, and configurable multi-tier approval workflows.
 
-### Additional Strong Open-Source Options
+- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+  Local-first, privacy-focused financial and envelope-budgeting app (Node.js/React). Ideal for small teams and boutique agencies needing multi-user encrypted expense tracking without third-party SaaS lock-in.
 
-- **Receipt Wrangler** — **Self-hosted receipt tracker with AI-assisted tagging** via Ollama, OpenAI, or Gemini . **Docker deployment** on a NAS or home server; **no data sent to someone else's cloud** . **Best for individuals and small teams** wanting to own their receipt archive with searchable metadata—not a full corporate card platform, but a practical receipt layer .
-- **12Bucks** — **Django-based finance app for freelancers and small businesses** with income/expense tracking, receipt uploads, and PDF export . **MIT licensed** . **Best for solo operators** needing basic expense tracking without corporate card features .
-- **Wallos** — **Open-source, self-hostable personal subscription tracker** with **9k+ GitHub stars** . Visualizes recurring expenses and manages budget . **Best for tracking SaaS subscriptions** rather than employee spending .
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+  Self-hosted financial manager (PHP/Laravel) with a rich REST API, double-entry bookkeeping, automated rules, and budget controls—frequently adapted by startups to track company accounts and operational spend.
 
-**Frameworks for building custom systems**: Choose **expense-claims-for-claude-code** for a complete agent-driven expense claims backend with GST/tax rules , **Quarter** for AI agent spending guardrails with human approvals , and **SpendSync** as a reference for reliable card-to-ERP reconciliation pipelines .
+- **[Wallos](https://github.com/ellite/Wallos)** [![GitHub stars](https://img.shields.io/github/stars/ellite/Wallos?style=social&color=white)](https://github.com/ellite/Wallos/stargazers)  
+  Open-source, self-hostable subscription tracker for visualizing recurring SaaS spend, renewal alerts, and category budgets.
 
-## How to Contribute
+- **[ExpenseOwl](https://github.com/Tanq16/ExpenseOwl)** [![GitHub stars](https://img.shields.io/github/stars/Tanq16/ExpenseOwl?style=social&color=white)](https://github.com/Tanq16/ExpenseOwl/stargazers)  
+  Lightweight, self-hosted expense tracker written in Go with a clean web UI for fast operational expense logging.
 
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+- **[Quarter](https://github.com/quarterso/quarter)** [![GitHub stars](https://img.shields.io/github/stars/quarterso/quarter?style=social&color=white)](https://github.com/quarterso/quarter/stargazers)  
+  Self-hosted spend-control gateway for **AI agents** featuring worst-case cost holds, configurable spending caps, human-in-the-loop approvals, shadow mode, and a tamper-evident audit ledger.
 
-Star the repo if you find it useful!
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-- Corporate card and spend management platforms handle payment credentials, employee PII, and financial transactions; enforce PCI DSS compliance, least-privilege card controls, and **never store raw card numbers**—Quarter explicitly refuses to store agent vendor keys .
-- **The corporate card itself cannot be open-sourced.** Issuing cards requires banking partnerships and regulatory compliance—Stripe Issuing, Brex, and Ramp provide the rails. **Open-source projects handle the layers around the card**: expense claims (expense-claims-for-claude-code ), spending guardrails for AI agents (Quarter ), and card-to-ERP reconciliation (SpendSync ). **Pricing varies significantly**: Ramp Free is genuinely $0/user with unlimited cards and a 2% cash-back account , Brex Essentials is $0 with a 30-day Premium trial , and Stripe Corporate Card is free with 1.5% cash back but requires a Stripe account . **Quarter is pre-release**—validate stability before relying on it for production spending controls . **Validate whether you need a managed card platform (Ramp, Brex, Stripe) or open-source expense/spend layers (expense-claims, Quarter, SpendSync)** before committing.
+- **[expense-claims-for-claude-code](https://github.com/Enterprise-DNA-OS/expense-claims-for-claude-code)** [![GitHub stars](https://img.shields.io/github/stars/Enterprise-DNA-OS/expense-claims-for-claude-code?style=social&color=white)](https://github.com/Enterprise-DNA-OS/expense-claims-for-claude-code/stargazers)  
+  Agent-driven open-source expense claims backend (runs on PGlite or Postgres/Supabase) with company card matching, duplicate checks, GST/tax rules, and reimbursement batch exports.
 
 ---
 
-**Made for finance teams, operations leaders, and developers building spend control infrastructure.**  
-Let's make corporate card and spend management more open, auditable, and agent-safe.
+## 🤝 How to Contribute
+
+1. Fork the repository.
+2. Add or update entries in `README.md` (follow the existing table/list format).
+3. Include: project name, official link, pricing/free-tier specifics (for SaaS) or GitHub repo link (for open-source).
+4. Submit a Pull Request with a brief summary.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Corporate-Card-Spend-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Corporate-Card-Spend-Management&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Corporate Card & Spend Management**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** and contribute new tools or pricing updates
+- 📢 **Share** it with your finance, ops, or engineering team
+- ☕ **Buy me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Corporate card and spend management platforms handle payment credentials, employee PII, and financial transactions; enforce PCI DSS compliance, least-privilege card controls, and **never store raw card numbers**.
+- **The corporate card itself cannot be open-sourced.** Issuing cards requires banking partnerships and regulatory compliance (e.g., Stripe Issuing, Brex, Ramp), while open-source projects handle the surrounding layers: ERP/expense claims, double-entry ledgers, and AI-agent spending guardrails.
