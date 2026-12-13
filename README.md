@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Card-Spend-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Card-Spend-Management?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Card-Spend-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Card-Spend-Management?style=flat-square&color=gold" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Corporate-Card-Spend-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -54,30 +54,30 @@ This repository tracks notable **SaaS platforms** and **open-source GitHub proje
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count. Self-hosted expense management, ERP spend control, and AI-agent spending guardrails.*
+*Sorted descending by GitHub Stars_Count. Self-hosted expense management, ERP spend control, and AI-agent spending guardrails.*
 
-- **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Comprehensive open-source ERP suite (Python/JS) with dedicated **Expenses** (receipt OCR, employee reimbursements) and **Purchase** modules for vendor bills, multi-tier purchase approvals, spend limits, and 3-way matching.
 
-- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Full-featured open-source ERP built on the Frappe framework. Includes **Expense Claims**, **Buying/Procurement**, cost-center budget tracking, spending limits, and configurable multi-tier approval workflows.
 
-- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   Local-first, privacy-focused financial and envelope-budgeting app (Node.js/React). Ideal for small teams and boutique agencies needing multi-user encrypted expense tracking without third-party SaaS lock-in.
 
-- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted financial manager (PHP/Laravel) with a rich REST API, double-entry bookkeeping, automated rules, and budget controls—frequently adapted by startups to track company accounts and operational spend.
 
-- **[Wallos](https://github.com/ellite/Wallos)** [![GitHub stars](https://img.shields.io/github/stars/ellite/Wallos?style=social&color=white)](https://github.com/ellite/Wallos/stargazers)  
+- **[Wallos](https://github.com/ellite/Wallos)** [![GitHub_Stars](https://img.shields.io/github/stars/ellite/Wallos?style=social&color=white)](https://github.com/ellite/Wallos/stargazers)  
   Open-source, self-hostable subscription tracker for visualizing recurring SaaS spend, renewal alerts, and category budgets.
 
-- **[ExpenseOwl](https://github.com/Tanq16/ExpenseOwl)** [![GitHub stars](https://img.shields.io/github/stars/Tanq16/ExpenseOwl?style=social&color=white)](https://github.com/Tanq16/ExpenseOwl/stargazers)  
+- **[ExpenseOwl](https://github.com/Tanq16/ExpenseOwl)** [![GitHub_Stars](https://img.shields.io/github/stars/Tanq16/ExpenseOwl?style=social&color=white)](https://github.com/Tanq16/ExpenseOwl/stargazers)  
   Lightweight, self-hosted expense tracker written in Go with a clean web UI for fast operational expense logging.
 
-- **[Quarter](https://github.com/quarterso/quarter)** [![GitHub stars](https://img.shields.io/github/stars/quarterso/quarter?style=social&color=white)](https://github.com/quarterso/quarter/stargazers)  
+- **[Quarter](https://github.com/quarterso/quarter)** [![GitHub_Stars](https://img.shields.io/github/stars/quarterso/quarter?style=social&color=white)](https://github.com/quarterso/quarter/stargazers)  
   Self-hosted spend-control gateway for **AI agents** featuring worst-case cost holds, configurable spending caps, human-in-the-loop approvals, shadow mode, and a tamper-evident audit ledger.
 
-- **[expense-claims-for-claude-code](https://github.com/Enterprise-DNA-OS/expense-claims-for-claude-code)** [![GitHub stars](https://img.shields.io/github/stars/Enterprise-DNA-OS/expense-claims-for-claude-code?style=social&color=white)](https://github.com/Enterprise-DNA-OS/expense-claims-for-claude-code/stargazers)  
+- **[expense-claims-for-claude-code](https://github.com/Enterprise-DNA-OS/expense-claims-for-claude-code)** [![GitHub_Stars](https://img.shields.io/github/stars/Enterprise-DNA-OS/expense-claims-for-claude-code?style=social&color=white)](https://github.com/Enterprise-DNA-OS/expense-claims-for-claude-code/stargazers)  
   Agent-driven open-source expense claims backend (runs on PGlite or Postgres/Supabase) with company card matching, duplicate checks, GST/tax rules, and reimbursement batch exports.
 
 ---
