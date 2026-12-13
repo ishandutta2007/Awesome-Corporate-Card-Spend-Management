@@ -1,6 +1,6 @@
 # Awesome-Corporate-Card-Spend-Management
 
-# Top Corporate Card & Spend Management Ecosystem
+## Top Corporate Card & Spend Management Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Corporate Cards, Expense Automation & Self-Hosted Spend Control Gateways*  
